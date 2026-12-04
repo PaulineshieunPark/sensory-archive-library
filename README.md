@@ -2,8 +2,7 @@
 
 자연의 감각을 ‘윤슬·볕뉘·코모레비’ 같은 감각어 카드로 보관하는 3D 웹 도서관입니다. 기상 빅데이터로 그 감각이 언제, 어디서 다시 일어날지 예보해 사람들을 밖으로 이끕니다.
 
-![감각 도서관 화면: 세이지빛 곡면 서가에 아크릴 감각어 카드가 꽂혀 있고 금빛 빛망울이 떠 있다](docs/screenshot-library.png)
-
+![감각 도서관 화면: 세이지빛 곡면 서가에 아크릴 감각어 카드가 꽂혀 있고 금빛 빛망울이 떠 있다](https://raw.githubusercontent.com/PaulineshieunPark/sensory-archive-library/main/screenshot-library.png)
 ## 프로젝트 소개
 
 - **과목:** 2026-2학기 Agentic AI Project (부산대학교 AI융합교육원)
@@ -19,8 +18,7 @@
 3. **감각 예보** (개발 중) — 감각어별 발생 조건(태양 고도, 바람, 구름, 습도)을 전 세계 기상 데이터에 대입해 장소·시간별 감각 지수(0–100)를 계산합니다.
 4. **기록하기** (개발 중) — 스마트폰으로 찍은 360° 사진·소리·메모를 올리면 날씨와 태양 고도가 자동으로 채워집니다.
 
-![윤슬 표본 화면: 호숫가 윤슬 영상 옆에 메타데이터 키트가 펼쳐져 있다](docs/screenshot-specimen.png)
-
+![윤슬 표본 화면: 호숫가 윤슬 영상 옆에 메타데이터 키트가 펼쳐져 있다](https://raw.githubusercontent.com/PaulineshieunPark/sensory-archive-library/main/screenshot-specimen.png)
 ## 사용하는 데이터
 
 | 데이터 | 용도 |
